@@ -6,10 +6,10 @@
 
 Teloa 组织级 GitHub Pages 入口与公共资源仓库：[teloa-ai.github.io](https://teloa-ai.github.io/?lang=zh-CN)。
 
-- [Teloa 官网](https://www.teloa.ai/)与[源代码](https://github.com/teloa-ai/teloa)
-- [产品文档](https://docs.teloa.ai/)
-- [资源市场](https://market.teloa.ai/)
-- [Teloa AI Security](https://security.teloa.ai/?lang=zh-CN)
+- [Teloa 官网](https://teloa.dev/)与[源代码](https://github.com/teloa-ai/teloa)
+- [产品文档](https://teloa.dev/docs/)
+- [资源市场](https://teloa.dev/market/)
+- [Teloa AI Security](https://teloa.dev/security/?lang=zh-CN)
 - [独立智能体安全基线与自评工具](https://github.com/teloa-ai/agent-baseline-assessor)
 
 ## 站点边界
@@ -20,4 +20,4 @@ Teloa 组织级 GitHub Pages 入口与公共资源仓库：[teloa-ai.github.io](
 
 默认语言为英文，?lang=zh-CN 可切换简体中文。站点采用静态 HTML 与本地资源，无分析追踪或数据收集。
 
-安全问题请参考[报告指引](https://security.teloa.ai/report/?lang=zh-CN)，或联系 [security@teloa.ai](mailto:security@teloa.ai)。品牌素材权利说明见 [assets/README.md](assets/README.md)。
+安全问题请参考[报告指引](https://teloa.dev/security/report/?lang=zh-CN)，或联系 [security@teloa.ai](mailto:security@teloa.ai)。品牌素材权利说明见 [assets/README.md](assets/README.md)。

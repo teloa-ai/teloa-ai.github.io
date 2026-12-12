@@ -6,10 +6,10 @@
 
 The organization-level GitHub Pages entry point for Teloa public projects and shared resources: [teloa-ai.github.io](https://teloa-ai.github.io/).
 
-- [Teloa website](https://www.teloa.ai/en/) and [source code](https://github.com/teloa-ai/teloa)
-- [Product documentation](https://docs.teloa.ai/en/)
-- [Resource marketplace](https://market.teloa.ai/en/)
-- [Teloa AI Security](https://security.teloa.ai/)
+- [Teloa website](https://teloa.dev/en/) and [source code](https://github.com/teloa-ai/teloa)
+- [Product documentation](https://teloa.dev/docs/en/)
+- [Resource marketplace](https://teloa.dev/market/en/)
+- [Teloa AI Security](https://teloa.dev/security/)
 - [Independent agent security baseline and assessment tool](https://github.com/teloa-ai/agent-baseline-assessor)
 
 ## Site boundaries
@@ -20,4 +20,4 @@ The security portal uses the separate [security-site repository](https://github.
 
 English is the default. Use ?lang=zh-CN for Simplified Chinese. The site uses static HTML and local assets, without analytics or data collection.
 
-For security reports, follow the [reporting guidance](https://security.teloa.ai/report/) or contact [security@teloa.ai](mailto:security@teloa.ai). Brand asset rights are described in [assets/README.md](assets/README.md).
+For security reports, follow the [reporting guidance](https://teloa.dev/security/report/) or contact [security@teloa.ai](mailto:security@teloa.ai). Brand asset rights are described in [assets/README.md](assets/README.md).
